@@ -13,8 +13,8 @@
   <meta property="og:description" content="Product & visual designer berbasis di Jakarta.">
   <meta property="og:image" content="foto.jpg">
   <meta property="og:type" content="profile">
-  <meta name="theme-color" content="#ff2d1a">
-  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'><rect width='64' height='64' fill='%23ff2d1a'/><text x='32' y='46' font-family='Arial Black,sans-serif' font-size='36' fill='%23111' text-anchor='middle'>NA</text></svg>">
+  <meta name="theme-color" content="#f0f1f0">
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'><rect width='64' height='64' fill='%230a181f'/><text x='32' y='46' font-family='Arial Black,sans-serif' font-size='36' fill='%23f0f1f0' text-anchor='middle'>NA</text></svg>">
 
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -23,23 +23,23 @@
   <style>
     /* ============================================================
        WARNA POSTER — ganti --poster untuk warna lain, contoh:
-       merah #ff2d1a · pink #ff8fc0 · kuning #ffd31a · biru #2b4bff
+       abu terang #f0f1f0 (sekarang) · merah #ff2d1a · pink #ff8fc0 · kuning #ffd31a
        Desain ini sengaja sama di mode terang & gelap (seperti poster cetak).
        ============================================================ */
     :root {
-      --poster: #ff2d1a;
-      --ink: #121212;
-      --ink-soft: rgba(18, 18, 18, .72);
-      --line: rgba(18, 18, 18, .85);
-      --paper: #e9e6df;
+      --poster: #f0f1f0;
+      --ink: #0a181f;
+      --ink-soft: rgba(10, 24, 31, .68);
+      --line: rgba(10, 24, 31, .85);
+      --paper: #dfe1e0;
       /* Fokus potongan foto (horizontal vertikal). Atur angka kedua
          agar bagian mata/wajah yang terlihat. 0% = atas, 100% = bawah */
       --photo-focus: 50% 38%;
     }
     @media (prefers-color-scheme: dark) {
-      :root:not([data-theme="light"]) { --paper: #1a1a1a; }
+      :root:not([data-theme="light"]) { --paper: #dfe1e0; }
     }
-    :root[data-theme="dark"] { --paper: #1a1a1a; }
+    :root[data-theme="dark"] { --paper: #dfe1e0; }
 
     * { box-sizing: border-box; margin: 0; padding: 0; }
 
@@ -58,7 +58,7 @@
       position: fixed; inset: -50%;
       pointer-events: none; z-index: 50;
       background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='220' height='220'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='3' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 .55 0'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");
-      opacity: .35;
+      opacity: .22;
       mix-blend-mode: multiply;
     }
 
