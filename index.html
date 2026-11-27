@@ -89,12 +89,6 @@
       display: grid; place-content: center;
       text-align: center; color: #8a877f;
     }
-    .photo .bar {
-      position: absolute; left: 0; right: 0; top: 0;
-      display: flex; justify-content: space-between;
-      padding: 18px 24px;
-      color: #fff; mix-blend-mode: difference;
-    }
 
     /* ---------- Blok poster ---------- */
     .sheet { padding: 22px 24px 0; }
@@ -178,7 +172,7 @@
 
     /* ---------- HP ---------- */
     @media (max-width: 720px) {
-      .photo .bar, .sheet, footer { padding-left: 16px; padding-right: 16px; }
+      .sheet, footer { padding-left: 16px; padding-right: 16px; }
       .photo { height: clamp(220px, 40vh, 360px); }
       .meta { grid-template-columns: 1fr auto; }
       .meta .center { order: 3; grid-column: 1 / -1; }
@@ -201,10 +195,6 @@
   <header class="photo">
     <div class="placeholder mono">Simpan foto Anda sebagai<br>foto.jpg</div>
     <img src="foto.jpg" alt="Foto Nama Anda" onerror="this.remove()">
-    <div class="bar mono">
-      <span>Nama Anda ©</span>
-      <span>Portfolio — <span class="year">2026</span></span>
-    </div>
   </header>
 
   <main class="sheet">
