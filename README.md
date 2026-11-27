@@ -1,6 +1,6 @@
 # Portfolio — Landing Page
 
-Halaman landing sederhana (gaya "link in bio") yang mengarahkan pengunjung ke akun sosial: Behance, LinkedIn, Instagram, Dribbble, GitHub, dan Email.
+Halaman perkenalan pribadi: foto, profil singkat, fakta singkat, dan link ke akun sosial (LinkedIn, Behance, Instagram, Dribbble) serta email.
 
 Satu file saja (`index.html`), tanpa build tool, tanpa dependensi. Otomatis mendukung mode terang & gelap, dan rapi di HP.
 
@@ -8,10 +8,10 @@ Satu file saja (`index.html`), tanpa build tool, tanpa dependensi. Otomatis mend
 
 Buka `index.html`, lalu cari komentar bertanda **UBAH DI SINI** / **PROFIL** / **LINK SOSIAL**:
 
-1. **Nama, peran, bio** — di bagian `<header class="profile">`.
-2. **Foto profil** — simpan foto (mis. `foto.jpg`) di folder ini, lalu ganti `NA` di dalam `<div class="avatar">` dengan `<img src="foto.jpg" alt="Nama Anda">`.
-3. **Link sosial** — ganti setiap `USERNAME` di atribut `href` dengan username Anda. Hapus blok `<li>…</li>` yang tidak dipakai.
-4. **Link utama** — tambahkan class `featured` pada link yang ingin ditonjolkan (default: Behance).
+1. **Foto** — simpan foto Anda dengan nama `foto.jpg` di folder ini (foto potret/tegak paling bagus). Selama belum ada, tampil placeholder.
+2. **Nama, kalimat pembuka, bio, lokasi** — di bagian `PROFIL SINGKAT` dan label lokasi di atas foto.
+3. **Fakta singkat** — tiga kolom "Saat ini / Pengalaman / Fokus".
+4. **Link sosial & email** — ganti setiap `USERNAME` dan `email@anda.com`. Hapus `<li>…</li>` yang tidak dipakai.
 5. **Warna aksen** — ubah `--accent` di bagian `:root` pada CSS.
 6. **Judul tab & deskripsi** — di bagian `<head>` paling atas.
 
